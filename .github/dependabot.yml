@@ -29,3 +29,5 @@ updates:
     ignore:
       - dependency-name: "phpunit/phpunit"
         versions: [ ">=10.0.0" ]
+      # This extension supports Bootstrap 5 only.
+      - dependency-name: "twbs/bootstrap"
